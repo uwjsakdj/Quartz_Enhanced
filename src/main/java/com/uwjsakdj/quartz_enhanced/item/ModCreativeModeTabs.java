@@ -2,10 +2,13 @@ package com.uwjsakdj.quartz_enhanced.item;
 
 import com.uwjsakdj.quartz_enhanced.Quartz_Enhanced;
 import com.uwjsakdj.quartz_enhanced.block.ModBlocks;
+import com.uwjsakdj.quartz_enhanced.init.ModPotions;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionUtils;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
@@ -64,10 +67,30 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.MOONLIGHT_BLADE.get());
                         pOutput.accept(ModItems.CHAOS_BLADE.get());
 
+
+                        //药水
+                        // --- 普通药水 ---
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.LONG_PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.STRONG_PRICKLY_POTION.get()));
+
+                        // --- 喷溅药水 ---
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), ModPotions.PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), ModPotions.LONG_PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), ModPotions.STRONG_PRICKLY_POTION.get()));
+
+                        // --- 滞留药水 ---
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), ModPotions.PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), ModPotions.LONG_PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), ModPotions.STRONG_PRICKLY_POTION.get()));
+
+                        // --- 药箭 ---
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.LONG_PRICKLY_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.STRONG_PRICKLY_POTION.get()));
                     }).build());
 
     public static void register(IEventBus eventBus){
         CREATIVE_MODE_TABS.register(eventBus);
     }
 }
-
