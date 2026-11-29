@@ -38,6 +38,18 @@
   "item.quartz_enhanced.quartz_splinter_bread": "石英の破片パン",
   "item.quartz_enhanced.chaos_blade": "混沌の刃",
   "item.quartz_enhanced.moonlight_blade": "明月の刃",
+  "item.minecraft.potion.effect.prickly": "トゲトゲのポーション",
+  "item.minecraft.splash_potion.effect.prickly": "トゲトゲのスプラッシュポーション",
+  "item.minecraft.lingering_potion.effect.prickly": "トゲトゲの残留ポーション",
+  "item.minecraft.tipped_arrow.effect.prickly": "トゲトゲの矢",
+  "item.minecraft.potion.effect.long_prickly": "トゲトゲのポーション",
+  "item.minecraft.splash_potion.effect.long_prickly": "トゲトゲのスプラッシュポーション",
+  "item.minecraft.lingering_potion.effect.long_prickly": "トゲトゲの残留ポーション",
+  "item.minecraft.tipped_arrow.effect.long_prickly": "トゲトゲの矢",
+  "item.minecraft.potion.effect.strong_prickly": "トゲトゲのポーション",
+  "item.minecraft.splash_potion.effect.strong_prickly": "トゲトゲのスプラッシュポーション",
+  "item.minecraft.lingering_potion.effect.strong_prickly": "トゲトゲの残留ポーション",
+  "item.minecraft.tipped_arrow.effect.strong_prickly": "トゲトゲの矢",
 
   "container.quartz_enhanced.resonance_workbench": "共鳴作業台",
 

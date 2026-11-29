@@ -38,6 +38,18 @@
   "item.quartz_enhanced.quartz_splinter_bread": "Quartz Splinter Bread",
   "item.quartz_enhanced.chaos_blade": "Chaos Blade",
   "item.quartz_enhanced.moonlight_blade": "Moonlight Blade",
+  "item.minecraft.potion.effect.prickly": "Potion of Prickly",
+  "item.minecraft.splash_potion.effect.prickly": "Splash Potion of Prickly",
+  "item.minecraft.lingering_potion.effect.prickly": "Lingering Potion of Prickly",
+  "item.minecraft.tipped_arrow.effect.prickly": "Arrow of Prickly",
+  "item.minecraft.potion.effect.long_prickly": "Potion of Prickly",
+  "item.minecraft.splash_potion.effect.long_prickly": "Splash Potion of Prickly",
+  "item.minecraft.lingering_potion.effect.long_prickly": "Lingering Potion of Prickly",
+  "item.minecraft.tipped_arrow.effect.long_prickly": "Arrow of Prickly",
+  "item.minecraft.potion.effect.strong_prickly": "Potion of Prickly",
+  "item.minecraft.splash_potion.effect.strong_prickly": "Splash Potion of Prickly",
+  "item.minecraft.lingering_potion.effect.strong_prickly": "Lingering Potion of Prickly",
+  "item.minecraft.tipped_arrow.effect.strong_prickly": "Arrow of Prickly",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 

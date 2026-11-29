@@ -38,6 +38,18 @@
   "item.quartz_enhanced.quartz_splinter_bread": "石英碎刺麵包",
   "item.quartz_enhanced.chaos_blade": "混沌之刃",
   "item.quartz_enhanced.moonlight_blade": "明月之刃",
+  "item.minecraft.potion.effect.prickly": "皮刺藥水",
+  "item.minecraft.splash_potion.effect.prickly": "飛濺型皮刺藥水",
+  "item.minecraft.lingering_potion.effect.prickly": "滯留型皮刺藥水",
+  "item.minecraft.tipped_arrow.effect.prickly": "皮刺之箭",
+  "item.minecraft.potion.effect.long_prickly": "皮刺藥水",
+  "item.minecraft.splash_potion.effect.long_prickly": "飛濺型皮刺藥水",
+  "item.minecraft.lingering_potion.effect.long_prickly": "滯留型皮刺藥水",
+  "item.minecraft.tipped_arrow.effect.long_prickly": "皮刺之箭",
+  "item.minecraft.potion.effect.strong_prickly": "皮刺藥水",
+  "item.minecraft.splash_potion.effect.strong_prickly": "飛濺型皮刺藥水",
+  "item.minecraft.lingering_potion.effect.strong_prickly": "滯留型皮刺藥水",
+  "item.minecraft.tipped_arrow.effect.strong_prickly": "皮刺之箭",
 
   "container.quartz_enhanced.resonance_workbench": "共鳴工作台",
 

@@ -38,6 +38,18 @@
   "item.quartz_enhanced.quartz_splinter_bread": "Хлеб с кварцевыми осколками",
   "item.quartz_enhanced.chaos_blade": "Клинок Хаоса",
   "item.quartz_enhanced.moonlight_blade": "Клинок Лунного Света",
+  "item.minecraft.potion.effect.prickly": "Зелье шипастости",
+  "item.minecraft.splash_potion.effect.prickly": "Взрывное зелье шипастости",
+  "item.minecraft.lingering_potion.effect.prickly": "Оседающее зелье шипастости",
+  "item.minecraft.tipped_arrow.effect.prickly": "Стрела шипастости",
+  "item.minecraft.potion.effect.long_prickly": "Зелье шипастости",
+  "item.minecraft.splash_potion.effect.long_prickly": "Взрывное зелье шипастости",
+  "item.minecraft.lingering_potion.effect.long_prickly": "Оседающее зелье шипастости",
+  "item.minecraft.tipped_arrow.effect.long_prickly": "Стрела шипастости",
+  "item.minecraft.potion.effect.strong_prickly": "Зелье шипастости",
+  "item.minecraft.splash_potion.effect.strong_prickly": "Взрывное зелье шипастости",
+  "item.minecraft.lingering_potion.effect.strong_prickly": "Оседающее зелье шипастости",
+  "item.minecraft.tipped_arrow.effect.strong_prickly": "Стрела шипастости",
 
   "container.quartz_enhanced.resonance_workbench": "Резонансный верстак",
 

@@ -38,6 +38,18 @@
   "item.quartz_enhanced.quartz_splinter_bread": "석영 파편 빵",
   "item.quartz_enhanced.chaos_blade": "혼돈의 칼날",
   "item.quartz_enhanced.moonlight_blade": "명월의 칼날",
+  "item.minecraft.potion.effect.prickly": "가시 물약",
+  "item.minecraft.splash_potion.effect.prickly": "투척용 가시 물약",
+  "item.minecraft.lingering_potion.effect.prickly": "잔류형 가시 물약",
+  "item.minecraft.tipped_arrow.effect.prickly": "가시 화살",
+  "item.minecraft.potion.effect.long_prickly": "가시 물약",
+  "item.minecraft.splash_potion.effect.long_prickly": "투척용 가시 물약",
+  "item.minecraft.lingering_potion.effect.long_prickly": "잔류형 가시 물약",
+  "item.minecraft.tipped_arrow.effect.long_prickly": "가시 화살",
+  "item.minecraft.potion.effect.strong_prickly": "가시 물약",
+  "item.minecraft.splash_potion.effect.strong_prickly": "투척용 가시 물약",
+  "item.minecraft.lingering_potion.effect.strong_prickly": "잔류형 가시 물약",
+  "item.minecraft.tipped_arrow.effect.strong_prickly": "가시 화살",
 
   "container.quartz_enhanced.resonance_workbench": "공명 작업대",
 
