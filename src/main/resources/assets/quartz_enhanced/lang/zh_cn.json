@@ -50,6 +50,14 @@
   "item.minecraft.splash_potion.effect.strong_prickly": "喷溅型皮刺药水",
   "item.minecraft.lingering_potion.effect.strong_prickly": "滞留型皮刺药水",
   "item.minecraft.tipped_arrow.effect.strong_prickly": "皮刺之箭",
+  "item.minecraft.potion.effect.leaf_phasing": "穿叶药水",
+  "item.minecraft.splash_potion.effect.leaf_phasing": "喷溅型穿叶药水",
+  "item.minecraft.lingering_potion.effect.leaf_phasing": "滞留型穿叶药水",
+  "item.minecraft.tipped_arrow.effect.leaf_phasing": "穿叶之箭",
+  "item.minecraft.potion.effect.long_leaf_phasing": "穿叶药水",
+  "item.minecraft.splash_potion.effect.long_leaf_phasing": "喷溅型穿叶药水",
+  "item.minecraft.lingering_potion.effect.long_leaf_phasing": "滞留型穿叶药水",
+  "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "穿叶之箭",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -89,8 +97,10 @@
   "itemGroup.quartz_enhanced_tab": "增强·石英",
 
   "effect.quartz_enhanced.prickly": "皮刺",
+  "effect.quartz_enhanced.leaf_phasing": "穿叶",
 
   "effect.quartz_enhanced.prickly.description": "受到近战攻击时，对攻击者造成荆棘反伤。等级越高，反伤倍率越高",
+  "effect.quartz_enhanced.leaf_phasing.description": "拥有此效果时可以像穿过空气一样穿过树叶。",
 
   "sound.quartz_enhanced.quartz_crush": "石英：磨碎",
 

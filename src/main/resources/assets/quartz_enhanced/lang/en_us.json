@@ -50,6 +50,14 @@
   "item.minecraft.splash_potion.effect.strong_prickly": "Splash Potion of Prickly",
   "item.minecraft.lingering_potion.effect.strong_prickly": "Lingering Potion of Prickly",
   "item.minecraft.tipped_arrow.effect.strong_prickly": "Arrow of Prickly",
+  "item.minecraft.potion.effect.leaf_phasing": "Potion of Leaf Phasing",
+  "item.minecraft.splash_potion.effect.leaf_phasing": "Splash Potion of Leaf Phasing",
+  "item.minecraft.lingering_potion.effect.leaf_phasing": "Lingering Potion of Leaf Phasing",
+  "item.minecraft.tipped_arrow.effect.leaf_phasing": "Arrow of Leaf Phasing",
+  "item.minecraft.potion.effect.long_leaf_phasing": "Potion of Leaf Phasing",
+  "item.minecraft.splash_potion.effect.long_leaf_phasing": "Splash Potion of Leaf Phasing",
+  "item.minecraft.lingering_potion.effect.long_leaf_phasing": "Lingering Potion of Leaf Phasing",
+  "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "Arrow of Leaf Phasing",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -83,8 +91,10 @@
   "itemGroup.quartz_enhanced_tab": "Quartz enhanced Tab",
 
   "effect.quartz_enhanced.prickly": "Prickly",
+  "effect.quartz_enhanced.leaf_phasing": "Leaf Phasing",
 
   "effect.quartz_enhanced.prickly.description": "When hit by a melee attack, reflects thorns damage back to the attacker. Higher levels increase the reflection multiplier.",
+  "effect.quartz_enhanced.leaf_phasing.description": "Allows you to pass through leaves as if they were air.",
 
   "sound.quartz_enhanced.quartz_crush": "Quartz crushed",
 
