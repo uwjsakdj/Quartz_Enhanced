@@ -9,7 +9,6 @@ import net.minecraftforge.common.crafting.conditions.ICondition;
 import net.minecraftforge.common.crafting.conditions.IConditionSerializer;
 
 public class ConfigCondition implements ICondition {
-    // 👈 改为 public static final
     public static final ResourceLocation ID = new ResourceLocation(Quartz_Enhanced.MOD_ID, "config");
     private final String recipeType;
 
