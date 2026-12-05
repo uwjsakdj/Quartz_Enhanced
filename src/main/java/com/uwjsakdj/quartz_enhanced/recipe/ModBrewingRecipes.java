@@ -45,6 +45,25 @@ public class ModBrewingRecipes {
                     Ingredient.of(Items.GLOWSTONE_DUST),
                     strongPricklyPotion
             ));
+
+            // ================= 穿叶药水 =================
+            ItemStack leafPhasingPotion = PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.LEAF_PHASING_POTION.get());
+            ItemStack longLeafPhasingPotion = PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.LONG_LEAF_PHASING_POTION.get());
+
+            // 1. 基础版：粗制的药水 + 自然共鸣石 = 穿叶药水
+            BrewingRecipeRegistry.addRecipe(new BrewingRecipe(
+                    StrictNBTIngredient.of(awkwardPotion),
+                    Ingredient.of(ModItems.NATURE_RESONANCE_STONE.get()),
+                    leafPhasingPotion
+            ));
+
+            // 2. 延长版：穿叶药水 + 红石 = 延长版穿叶药水
+            BrewingRecipeRegistry.addRecipe(new BrewingRecipe(
+                    StrictNBTIngredient.of(leafPhasingPotion),
+                    Ingredient.of(Items.REDSTONE),
+                    longLeafPhasingPotion
+            ));
+
         });
     }
 }

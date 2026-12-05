@@ -25,6 +25,15 @@ public class ModPotions {
     public static final RegistryObject<Potion> STRONG_PRICKLY_POTION = POTIONS.register("strong_prickly",
             () -> new Potion(new MobEffectInstance(ModEffects.PRICKLY.get(), 1800, 1)));
 
+    // --- 穿叶药水 ---
+    // 基础版：3分钟，等级 I
+    public static final RegistryObject<Potion> LEAF_PHASING_POTION = POTIONS.register("leaf_phasing",
+            () -> new Potion(new MobEffectInstance(ModEffects.LEAF_PHASING.get(), 3600, 0)));
+
+    // 延长版：8分钟，等级 I
+    public static final RegistryObject<Potion> LONG_LEAF_PHASING_POTION = POTIONS.register("long_leaf_phasing",
+            () -> new Potion(new MobEffectInstance(ModEffects.LEAF_PHASING.get(), 9600, 0)));
+
     public static void register(IEventBus eventBus) {
         POTIONS.register(eventBus);
     }

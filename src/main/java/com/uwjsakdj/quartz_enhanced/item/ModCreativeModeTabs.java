@@ -88,6 +88,24 @@ public class ModCreativeModeTabs {
                         pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.PRICKLY_POTION.get()));
                         pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.LONG_PRICKLY_POTION.get()));
                         pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.STRONG_PRICKLY_POTION.get()));
+
+                        // --- 穿叶药水 ---
+                        // 普通药水
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.LEAF_PHASING_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.POTION), ModPotions.LONG_LEAF_PHASING_POTION.get()));
+
+                        // 喷溅药水
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), ModPotions.LEAF_PHASING_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.SPLASH_POTION), ModPotions.LONG_LEAF_PHASING_POTION.get()));
+
+                        // 滞留药水
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), ModPotions.LEAF_PHASING_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.LINGERING_POTION), ModPotions.LONG_LEAF_PHASING_POTION.get()));
+
+                        // 药箭
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.LEAF_PHASING_POTION.get()));
+                        pOutput.accept(PotionUtils.setPotion(new ItemStack(Items.TIPPED_ARROW), ModPotions.LONG_LEAF_PHASING_POTION.get()));
+
                     }).build());
 
     public static void register(IEventBus eventBus){

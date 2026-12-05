@@ -8,6 +8,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.NotNull;
 
+@SuppressWarnings("removal")
 public class IssueReportScreen extends Screen {
     private final Screen parent;
     private static final String GITHUB_ISSUES_URL = "https://github.com/uwjsakdj/Quartz_Enhanced/issues";
