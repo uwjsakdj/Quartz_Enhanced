@@ -2,7 +2,7 @@ package com.uwjsakdj.quartz_enhanced.item;
 
 import com.uwjsakdj.quartz_enhanced.Quartz_Enhanced;
 import com.uwjsakdj.quartz_enhanced.block.ModBlocks;
-import com.uwjsakdj.quartz_enhanced.init.ModPotions;
+import com.uwjsakdj.quartz_enhanced.init.potion.ModPotions;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
