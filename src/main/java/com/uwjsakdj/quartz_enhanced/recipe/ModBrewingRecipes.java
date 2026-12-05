@@ -1,7 +1,7 @@
 package com.uwjsakdj.quartz_enhanced.recipe;
 
 import com.uwjsakdj.quartz_enhanced.Quartz_Enhanced;
-import com.uwjsakdj.quartz_enhanced.init.ModPotions;
+import com.uwjsakdj.quartz_enhanced.init.potion.ModPotions;
 import com.uwjsakdj.quartz_enhanced.item.ModItems;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
