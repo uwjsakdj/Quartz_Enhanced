@@ -4,6 +4,7 @@ plugins {
     id 'maven-publish'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
     id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    id 'org.spongepowered.mixin' version '0.7.+'
 }
 
 version = mod_version
@@ -57,6 +58,12 @@ minecraft {
             args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
         }
     }
+
+}
+
+mixin {
+    add sourceSets.main, "quartz_enhanced.refmap.json"
+    config "quartz_enhanced.mixins.json"
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
@@ -84,6 +91,8 @@ dependencies {
 
     // 添加 JEED (Just Enough Effect Descriptions) 用于在 JEI 中显示 Buff 描述
     runtimeOnly fg.deobf("curse.maven:jeed-532286:5186339")
+
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
 
 // ========== 资源处理 ==========

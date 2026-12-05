@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.uwjsakdj.quartz_enhanced.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "quartz_enhanced.refmap.json",
+  "mixins": [
+    "LeafPhasingMixin"
+  ],
+  "minVersion": "0.8"
+}
