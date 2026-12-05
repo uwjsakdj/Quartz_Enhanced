@@ -1,4 +1,4 @@
-package com.uwjsakdj.quartz_enhanced.init;
+package com.uwjsakdj.quartz_enhanced.init.potion;
 
 import com.uwjsakdj.quartz_enhanced.Quartz_Enhanced;
 import com.uwjsakdj.quartz_enhanced.effect.ModEffects;
