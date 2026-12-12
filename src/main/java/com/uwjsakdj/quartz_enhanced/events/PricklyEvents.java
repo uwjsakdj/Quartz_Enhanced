@@ -1,6 +1,8 @@
 package com.uwjsakdj.quartz_enhanced.events;
 
 import com.uwjsakdj.quartz_enhanced.effect.ModEffects;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.Entity;
@@ -13,9 +15,9 @@ import net.minecraftforge.fml.common.Mod;
 @Mod.EventBusSubscriber(modid = "quartz_enhanced", bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class PricklyEvents {
 
-    /** 基础反伤倍率（I 级） */
+    // 基础反伤倍率（I 级）
     private static final float BASE_MULTIPLIER = 1.5F;
-    /** 每提升一级额外增加的倍率 */
+    // 每提升一级额外增加的倍率
     private static final float MULTIPLIER_PER_LEVEL = 0.2F;
 
     @SubscribeEvent
@@ -41,8 +43,22 @@ public class PricklyEvents {
         int amplifier = prickly.getAmplifier();
         float multiplier = BASE_MULTIPLIER + MULTIPLIER_PER_LEVEL * amplifier;
 
-        // 6. 对攻击者造成反伤，使用荆棘伤害源（不会二次触发皮刺）
+        // 6. 对攻击者造成反伤，使用自定义死亡信息
         float reflectDamage = event.getAmount() * multiplier;
-        livingAttacker.hurt(livingAttacker.damageSources().thorns(victim), reflectDamage);
+
+        DamageSource customThorns = new DamageSource(
+                livingAttacker.damageSources().thorns(victim).typeHolder(),
+                victim,
+                victim
+        ) {
+            @Override
+            public Component getLocalizedDeathMessage(LivingEntity living) {
+                return Component.translatable("death.attack.prickly",
+                        living.getDisplayName(),
+                        victim.getDisplayName());
+            }
+        };
+
+        livingAttacker.hurt(customThorns, reflectDamage);
     }
 }
