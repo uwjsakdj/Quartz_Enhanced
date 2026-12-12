@@ -104,7 +104,7 @@ public class ResonanceWorkbenchBlockEntity extends BlockEntity implements Worldl
             // 2. 如果判定会爆炸，且进度达到 50%
             if (willExplode && progress >= maxProgress / 2) {
 
-               
+                // 1. 清空内部的所有物品
                 this.clearContent();
 
                 // 2. 将方块直接替换为空气
