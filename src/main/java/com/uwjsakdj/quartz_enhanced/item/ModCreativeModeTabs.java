@@ -66,7 +66,8 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.NATURE_QUARTZ_BOOTS.get());
                         pOutput.accept(ModItems.MOONLIGHT_BLADE.get());
                         pOutput.accept(ModItems.CHAOS_BLADE.get());
-
+                        //第三部分
+                        pOutput.accept(ModItems.BLAZE_RESONANCE_STONE.get());
 
                         //药水
                         // --- 普通药水 ---

@@ -1,0 +1,18 @@
+{
+  "type": "quartz_enhanced:resonance",
+  "resonance": {
+    "item": "quartz_enhanced:resonance_stone"
+  },
+  "ingredients": [
+    { "item": "minecraft:magma_cream" },
+    { "item": "minecraft:magma_cream" },
+    { "item": "minecraft:blaze_rod" },
+    { "item": "minecraft:blaze_rod" }
+  ],
+  "output": {
+    "item": "quartz_enhanced:blaze_resonance_stone",
+    "count": 1
+  },
+  "time": 200,
+  "safety": 975
+}
