@@ -18,8 +18,6 @@ public class ModItems {
             DeferredRegister.create(ForgeRegistries.ITEMS, Quartz_Enhanced.MOD_ID);
 
 //第一部分
-    /*public static final RegistryObject<Item> TEST =
-            ITEMS.register("test", () -> new Item(new Item.Properties()));*/
     public static final RegistryObject<Item> REINFORCED_QUARTZ_INGOT =
             ITEMS.register("reinforced_quartz_ingot", () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> UNSMELT_QUARTZ_MIXTURE =
