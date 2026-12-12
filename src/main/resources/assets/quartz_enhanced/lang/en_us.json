@@ -58,6 +58,7 @@
   "item.minecraft.splash_potion.effect.long_leaf_phasing": "Splash Potion of Leaf Phasing",
   "item.minecraft.lingering_potion.effect.long_leaf_phasing": "Lingering Potion of Leaf Phasing",
   "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "Arrow of Leaf Phasing",
+  "item.quartz_enhanced.blaze_resonance_stone": "Blaze Resonance Stone",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -103,6 +104,10 @@
   "message.quartz_enhanced.moonlight_blade.nether": "There is no moonlight in the Nether!",
   "message.quartz_enhanced.moonlight_blade.day": "The sunlight is too bright to gather moonlight!",
   "message.quartz_enhanced.moonlight_blade.cooldown": "Moonlight cooldown: %s seconds",
+
+  "death.attack.resonance_workbench_explosion": "%1$s died due to improper crafting operations",
+  "death.attack.resonance_workbench_explosion.player": "%1$s was blown up by %2$s's failed crafting",
+  "death.attack.prickly": "%1$s was pricked to death by %2$s",
 
   "advancements.quartz_enhanced.root.title": "Quartz Enhanced",
   "advancements.quartz_enhanced.root.description": "Begin your journey of quartz enhancement",

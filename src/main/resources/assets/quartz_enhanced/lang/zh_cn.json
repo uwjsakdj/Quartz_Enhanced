@@ -58,6 +58,7 @@
   "item.minecraft.splash_potion.effect.long_leaf_phasing": "喷溅型穿叶药水",
   "item.minecraft.lingering_potion.effect.long_leaf_phasing": "滞留型穿叶药水",
   "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "穿叶之箭",
+  "item.quartz_enhanced.blaze_resonance_stone": "烈焰共鸣石",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -87,6 +88,10 @@
   "tooltip.quartz_enhanced.moonlight_blade.line2": "一把吸收了月光的石英剑",
   "tooltip.quartz_enhanced.moonlight_blade.line3": "石英☆典藏",
   "tooltip.quartz_enhanced.moonlight_blade.cooldown": "技能冷却中: %s 秒",
+
+  "death.attack.resonance_workbench_explosion": "%1$s 因合成操作不当被炸死了",
+  "death.attack.resonance_workbench_explosion.player": "%1$s 被 %2$s 的失败合成给炸死了",
+  "death.attack.prickly": "%1$s 被 %2$s 身上的刺扎死了",
 
   "message.quartz_enhanced.insufficient_experience": "经验不足！需要至少45级经验才能释放此法术。",
   "message.quartz_enhanced.chaos_blade.cooldown": "混沌之力冷却中: %s 秒",
