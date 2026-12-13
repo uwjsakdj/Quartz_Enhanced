@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "quartz_enhanced:block/blaze_quartz_block" }
+  }
+}

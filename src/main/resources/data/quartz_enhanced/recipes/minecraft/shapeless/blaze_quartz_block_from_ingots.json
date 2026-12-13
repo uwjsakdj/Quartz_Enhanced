@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "quartz_enhanced:blaze_quartz_ingot"
+    }
+  },
+  "result": {
+    "item": "quartz_enhanced:blaze_quartz_block",
+    "count": 1
+  }
+}

@@ -3,6 +3,7 @@
   "values": [
     "quartz_enhanced:reinforced_quartz_block",
     "quartz_enhanced:nature_quartz_block",
-    "quartz_enhanced:resonance_workbench"
+    "quartz_enhanced:resonance_workbench",
+    "quartz_enhanced:blaze_quartz_block"
   ]
 }

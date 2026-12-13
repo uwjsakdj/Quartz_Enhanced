@@ -100,10 +100,12 @@ public class ModItems {
             ITEMS.register("moonlight_blade", MoonlightBlade::new);
 
     //第三部分
-    // 烈焰共鸣石
     public static final RegistryObject<Item> BLAZE_RESONANCE_STONE =
             ITEMS.register("blaze_resonance_stone", () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
-
+    public static final RegistryObject<Item> BLAZE_QUARTZ_INGOT =
+            ITEMS.register("blaze_quartz_ingot", () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> BLAZE_QUARTZ_NUGGET =
+            ITEMS.register("blaze_quartz_nugget", () -> new Item(new Item.Properties().fireResistant()));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

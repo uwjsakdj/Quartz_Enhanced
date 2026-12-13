@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "quartz_enhanced:blaze_quartz_block"
+    }
+  ],
+  "result": {
+    "item": "quartz_enhanced:blaze_quartz_ingot",
+    "count": 9
+  }
+}

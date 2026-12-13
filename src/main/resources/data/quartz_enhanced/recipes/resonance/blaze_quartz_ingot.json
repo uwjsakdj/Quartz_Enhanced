@@ -1,0 +1,18 @@
+{
+  "type": "quartz_enhanced:resonance",
+  "resonance": {
+    "item": "quartz_enhanced:blaze_resonance_stone"
+  },
+  "ingredients": [
+    { "item": "quartz_enhanced:nature_quartz_ingot" },
+    { "item": "quartz_enhanced:nature_quartz_ingot" },
+    { "item": "quartz_enhanced:nature_quartz_ingot" },
+    { "item": "quartz_enhanced:nature_quartz_ingot" }
+  ],
+  "output": {
+    "item": "quartz_enhanced:blaze_quartz_ingot",
+    "count": 4
+  },
+  "time": 150,
+  "safety": 1000
+}
