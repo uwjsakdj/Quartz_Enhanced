@@ -3,6 +3,7 @@ package com.uwjsakdj.quartz_enhanced.events;
 import com.uwjsakdj.quartz_enhanced.init.tool.MoonlightBlade;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
@@ -15,6 +16,7 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
+import org.jetbrains.annotations.NotNull;
 
 import java.util.HashMap;
 import java.util.Iterator;
@@ -39,6 +41,9 @@ public class MoonlightBladeEvents {
     // ==================== 环境伤害与攻速加成 ====================
     @SubscribeEvent
     public static void onLivingHurt(LivingHurtEvent event) {
+        // 如果是月光之刃的延迟技能伤害，跳过环境加成
+        if ("moonlight_blade_skill".equals(event.getSource().getMsgId())) return;
+
         if (event.getSource().getEntity() instanceof Player player && player.getMainHandItem().getItem() instanceof MoonlightBlade) {
             float multiplier = getEnvironmentMultiplier(player.level());
             if (multiplier > 1.0F) {
@@ -47,7 +52,7 @@ public class MoonlightBladeEvents {
         }
     }
 
-    // 👈 修改：加入夜视逻辑和攻速加成
+    // 加入夜视逻辑和攻速加成
     @SubscribeEvent
     public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
         if (event.phase != TickEvent.Phase.END || event.player.level().isClientSide) return;
@@ -56,11 +61,11 @@ public class MoonlightBladeEvents {
 
         boolean holdingBlade = player.getMainHandItem().getItem() instanceof MoonlightBlade || player.getOffhandItem().getItem() instanceof MoonlightBlade;
 
-        // 1. 夜视逻辑：主世界夜晚 或 末地
+        // 1. 夜视逻辑：任何有天空光照的维度在夜晚，或末地
         boolean isNight = !level.isDay();
         if (holdingBlade) {
-            if (level.dimension().equals(Level.END) || (level.dimension().equals(Level.OVERWORLD) && isNight)) {
-                // 给予夜视，持续 300 ticks（15秒），每 tick 刷新，离开条件后 15 秒消失
+            if (level.dimension().equals(Level.END)
+                    || (level.dimensionType().hasSkyLight() && isNight)) {
                 player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 300, 0, false, false, false));
             }
         }
@@ -82,9 +87,10 @@ public class MoonlightBladeEvents {
     }
 
     private static float getEnvironmentMultiplier(Level level) {
-        if (level.dimension().equals(Level.NETHER)) return 1.0F;
-        if (level.dimension().equals(Level.END)) return 1.2F;
+        // 没有天空光照的维度（下界、纯洞穴维度等）没有月光，不加成
+        if (!level.dimensionType().hasSkyLight()) return 1.0F;
 
+        // 以下逻辑对主世界、末地、天境以及所有有天空的模组维度通用
         boolean isNight = !level.isDay();
         if (!isNight) return 1.0F;
 
@@ -133,12 +139,23 @@ public class MoonlightBladeEvents {
             target.addEffect(new MobEffectInstance(MobEffects.GLOWING, 5, 0, false, false));
 
             if (info.ticks <= 0) {
-                float damage = target.getMaxHealth() * 0.5F + 5.0F;
-                target.hurt(target.damageSources().playerAttack(info.attacker), damage);
+                // 修改：扣除目标当前（剩余）生命值的 25%
+                float damage = target.getHealth() * 0.25F;
 
-                if (target.getHealth() > 0 && !target.isDeadOrDying() && target.getHealth() > target.getMaxHealth() - damage + 1) {
-                    target.setHealth(Math.max(0, target.getHealth() - damage));
-                }
+                // 创建带有特殊 msgId 的伤害源，用于绕过环境加成
+                DamageSource skillSource = new DamageSource(
+                        target.damageSources().playerAttack(info.attacker).typeHolder(),
+                        info.attacker,
+                        info.attacker
+                ) {
+                    @Override
+                    public @NotNull String getMsgId() {
+                        return "moonlight_blade_skill";
+                    }
+                };
+
+                // 造成伤害
+                target.hurt(skillSource, damage);
 
                 target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 400, 2));
                 target.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 600, 2));

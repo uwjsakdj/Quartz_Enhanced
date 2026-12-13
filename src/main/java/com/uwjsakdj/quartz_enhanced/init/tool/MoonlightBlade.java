@@ -40,13 +40,17 @@ public class MoonlightBlade extends SwordItem {
     public @NotNull InteractionResultHolder<ItemStack> use(@NotNull Level level, @NotNull Player player, @NotNull InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
 
-        if (level.dimension().equals(Level.NETHER)) {
-            if (!level.isClientSide) player.displayClientMessage(Component.translatable("message.quartz_enhanced.moonlight_blade.nether").withStyle(ChatFormatting.RED), true);
+        // 下界不可用（hasSkyLight 为 false，也能兜底）
+        if (!level.dimensionType().hasSkyLight() && !level.dimension().equals(Level.END)) {
+            if (!level.isClientSide) player.displayClientMessage(
+                    Component.translatable("message.quartz_enhanced.moonlight_blade.nether").withStyle(ChatFormatting.RED), true);
             return InteractionResultHolder.fail(stack);
         }
 
-        if (level.dimension().equals(Level.OVERWORLD) && level.isDay()) {
-            if (!level.isClientSide) player.displayClientMessage(Component.translatable("message.quartz_enhanced.moonlight_blade.day").withStyle(ChatFormatting.RED), true);
+        // 有天空且是白天 → 拒绝（末地 isDay() 永远为 false，所以不会被拦）
+        if (level.dimensionType().hasSkyLight() && level.isDay()) {
+            if (!level.isClientSide) player.displayClientMessage(
+                    Component.translatable("message.quartz_enhanced.moonlight_blade.day").withStyle(ChatFormatting.RED), true);
             return InteractionResultHolder.fail(stack);
         }
 
@@ -78,7 +82,7 @@ public class MoonlightBlade extends SwordItem {
     public void onUseTick(@NotNull Level level, @NotNull LivingEntity livingEntity, @NotNull ItemStack stack, int remainingUseDuration) {
         if (!(livingEntity instanceof Player player)) return;
 
-        // 👈 使用新的辅助方法检测目标
+        // 使用新的辅助方法检测目标
         LivingEntity target = getAimingTarget(player);
         if (target != null) {
             target.addEffect(new MobEffectInstance(MobEffects.GLOWING, 5, 0, false, false));
@@ -101,7 +105,7 @@ public class MoonlightBlade extends SwordItem {
         int useTime = 72000 - timeLeft;
         if (useTime < 40) return;
 
-        // 👈 使用新的辅助方法检测目标
+        // 使用新的辅助方法检测目标
         LivingEntity target = getAimingTarget(player);
         if (target != null) {
             MoonlightBladeEvents.addMarkedTarget(target, player);
@@ -110,7 +114,7 @@ public class MoonlightBlade extends SwordItem {
         }
     }
 
-    // 👈 新增辅助方法：基于 AABB 碰撞箱扫描，完美兼容末影龙等巨型实体
+    // 新增辅助方法：基于 AABB 碰撞箱扫描，完美兼容末影龙等巨型实体
     @Nullable
     private LivingEntity getAimingTarget(Player player) {
         double reach = 20.0D; // 增加探测距离
