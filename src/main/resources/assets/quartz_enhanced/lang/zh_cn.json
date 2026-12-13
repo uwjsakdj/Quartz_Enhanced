@@ -59,6 +59,9 @@
   "item.minecraft.lingering_potion.effect.long_leaf_phasing": "滞留型穿叶药水",
   "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "穿叶之箭",
   "item.quartz_enhanced.blaze_resonance_stone": "烈焰共鸣石",
+  "item.quartz_enhanced.blaze_quartz_ingot": "烈焰石英锭",
+  "item.quartz_enhanced.blaze_quartz_nugget": "烈焰石英粒",
+  "block.quartz_enhanced.blaze_quartz_block": "烈焰石英块",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -131,6 +134,8 @@
   "advancements.quartz_enhanced.moonlight_blade.description": "获得明月之刃",
   "advancements.quartz_enhanced.chaos_blade.title": "执掌混沌",
   "advancements.quartz_enhanced.chaos_blade.description": "获得混沌之刃",
+  "advancements.quartz_enhanced.blaze_quartz_ingot.title": "野火烧不尽",
+  "advancements.quartz_enhanced.blaze_quartz_ingot.description": "获得烈焰石英锭",
 
   "jei.quartz_enhanced.resonance": "共鸣",
   "jei.quartz_enhanced.safety": "安全性: %s%%",

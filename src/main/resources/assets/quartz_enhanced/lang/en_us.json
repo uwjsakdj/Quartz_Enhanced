@@ -59,6 +59,9 @@
   "item.minecraft.lingering_potion.effect.long_leaf_phasing": "Lingering Potion of Leaf Phasing",
   "item.minecraft.tipped_arrow.effect.long_leaf_phasing": "Arrow of Leaf Phasing",
   "item.quartz_enhanced.blaze_resonance_stone": "Blaze Resonance Stone",
+  "item.quartz_enhanced.blaze_quartz_ingot": "Blaze Quartz Ingot",
+  "item.quartz_enhanced.blaze_quartz_nugget": "Blaze Quartz Nugget",
+  "block.quartz_enhanced.blaze_quartz_block": "Blaze Quartz Block",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -131,6 +134,8 @@
   "advancements.quartz_enhanced.moonlight_blade.description": "Obtain the Moonlight Blade",
   "advancements.quartz_enhanced.chaos_blade.title": "Wielder of Chaos",
   "advancements.quartz_enhanced.chaos_blade.description": "Obtain the Chaos Blade",
+  "advancements.quartz_enhanced.blaze_quartz_ingot.title": "Wildfire Cannot Burn It Out",
+  "advancements.quartz_enhanced.blaze_quartz_ingot.description": "Obtain a Blaze Quartz Ingot",
 
   "jei.quartz_enhanced.resonance": "Resonance",
   "jei.quartz_enhanced.safety": "Safety: %s%%",
