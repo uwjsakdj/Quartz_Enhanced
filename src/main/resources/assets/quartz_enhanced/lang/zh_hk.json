@@ -1,4 +1,6 @@
 {
+  "notice.quartz_enhanced.translation": "自 2.0.0 版本起，本模組將停止維護此語言檔案，後續翻譯工作交由社群負責。如需提交翻譯，請前往 GitHub 儲存庫（https://github.com/uwjsakdj/Quartz_Enhanced/issues）建立 Issue 或 Pull Request。",
+
   "item.quartz_enhanced.reinforced_quartz_ingot": "增強石英錠",
   "item.quartz_enhanced.unsmelted_quartz_mixture": "尚未熔煉的石英混合物",
   "item.quartz_enhanced.quartz_apple": "石英蘋果",

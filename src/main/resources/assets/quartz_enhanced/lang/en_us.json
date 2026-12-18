@@ -61,13 +61,14 @@
   "item.quartz_enhanced.blaze_resonance_stone": "Blaze Resonance Stone",
   "item.quartz_enhanced.blaze_quartz_ingot": "Blaze Quartz Ingot",
   "item.quartz_enhanced.blaze_quartz_nugget": "Blaze Quartz Nugget",
-  "block.quartz_enhanced.blaze_quartz_block": "Blaze Quartz Block",
+  "item.quartz_enhanced.blaze_quartz_sword":"Blaze Quartz Sword",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
   "block.quartz_enhanced.reinforced_quartz_block": "Reinforced Quartz Block",
   "block.quartz_enhanced.nature_quartz_block": "Nature Quartz Block",
   "block.quartz_enhanced.resonance_workbench": "Resonance Workbench",
+  "block.quartz_enhanced.blaze_quartz_block": "Blaze Quartz Block",
 
   "tooltip.quartz_enhanced.high_performance_note": "§7High performance requirements",
   "tooltip.quartz_enhanced.reinforced_quartz_damage": "§7Shattered quartz grants increased damage",

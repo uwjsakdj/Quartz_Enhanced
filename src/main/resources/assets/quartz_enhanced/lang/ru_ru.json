@@ -1,4 +1,6 @@
 {
+  "notice.quartz_enhanced.translation": "Начиная с версии 2.0.0, обновление этого языкового файла прекращается, а дальнейшая работа над переводом передаётся сообществу. Чтобы предложить перевод, создайте Issue или Pull Request в репозитории GitHub (https://github.com/uwjsakdj/Quartz_Enhanced/issues).",
+
   "item.quartz_enhanced.reinforced_quartz_ingot": "Усиленный кварцевый слиток",
   "item.quartz_enhanced.unsmelted_quartz_mixture": "Неплавленная кварцевая смесь",
   "item.quartz_enhanced.quartz_apple": "Кварцевое яблоко",

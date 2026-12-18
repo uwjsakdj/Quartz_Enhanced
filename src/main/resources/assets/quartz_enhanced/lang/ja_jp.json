@@ -1,4 +1,6 @@
 {
+  "notice.quartz_enhanced.translation": "2.0.0 以降、この言語ファイルの更新は停止し、今後の翻訳作業はコミュニティに引き継ぎます。翻訳の提出は GitHub（https://github.com/uwjsakdj/Quartz_Enhanced/issues）にて Issue または Pull Request でお願いします。",
+
   "item.quartz_enhanced.reinforced_quartz_ingot": "増強石英インゴット",
   "item.quartz_enhanced.unsmelted_quartz_mixture": "未精錬石英混合物",
   "item.quartz_enhanced.quartz_apple": "石英リンゴ",

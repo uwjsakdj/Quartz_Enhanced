@@ -1,4 +1,6 @@
 {
+  "notice.quartz_enhanced.translation": "2.0.0 버전부터 이 언어 파일의 업데이트는 중단되며, 향후 번역 작업은 커뮤니티에서 담당합니다. 번역 제출은 GitHub(https://github.com/uwjsakdj/Quartz_Enhanced/issues)에 Issue 또는 Pull Request로 남겨 주세요.",
+
   "item.quartz_enhanced.reinforced_quartz_ingot": "증강 석영 주괴",
   "item.quartz_enhanced.unsmelted_quartz_mixture": "미용해 석영 혼합물",
   "item.quartz_enhanced.quartz_apple": "석영 사과",
