@@ -71,6 +71,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.BLAZE_QUARTZ_INGOT.get());
                         pOutput.accept(ModItems.BLAZE_QUARTZ_NUGGET.get());
                         pOutput.accept(ModBlocks.BLAZE_QUARTZ_BLOCK.get());
+                        pOutput.accept(ModItems.BLAZE_QUARTZ_SWORD.get());
 
                         //药水
                         // --- 普通药水 ---

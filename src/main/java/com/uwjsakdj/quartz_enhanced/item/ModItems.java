@@ -106,6 +106,9 @@ public class ModItems {
             ITEMS.register("blaze_quartz_ingot", () -> new Item(new Item.Properties().fireResistant()));
     public static final RegistryObject<Item> BLAZE_QUARTZ_NUGGET =
             ITEMS.register("blaze_quartz_nugget", () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> BLAZE_QUARTZ_SWORD =
+            ITEMS.register("blaze_quartz_sword", BlazeQuartzSword::new);
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
