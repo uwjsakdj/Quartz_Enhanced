@@ -114,6 +114,8 @@ public class ModItems {
             ITEMS.register("blaze_quartz_pickaxe", BlazeQuartzPickaxe::new);
     public static final RegistryObject<Item> ROASTED_SEEDS =
             ITEMS.register("roasted_seeds", RoastedSeeds::new);
+    public static final RegistryObject<Item> BLAZE_QUARTZ_SHOVEL =
+            ITEMS.register("blaze_quartz_shovel", BlazeQuartzShovel::new);
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

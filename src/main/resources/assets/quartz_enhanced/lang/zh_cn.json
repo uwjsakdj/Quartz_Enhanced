@@ -65,6 +65,7 @@
   "item.quartz_enhanced.blaze_quartz_axe": "烈焰石英斧",
   "item.quartz_enhanced.blaze_quartz_pickaxe": "烈焰石英镐",
   "item.quartz_enhanced.roasted_seeds": "烤种子",
+  "item.quartz_enhanced.blaze_quartz_shovel": "烈焰石英锹",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -99,6 +100,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_normal": "普通",
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "炭化",
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "形态切换冷却中：%s 秒",
+  "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "潜行 + 右键：烧尽周围植物",
 
   "death.attack.resonance_workbench_explosion": "%1$s 因合成操作不当被炸死了",
   "death.attack.resonance_workbench_explosion.player": "%1$s 被 %2$s 的失败合成给炸死了",

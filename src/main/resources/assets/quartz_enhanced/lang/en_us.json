@@ -65,6 +65,7 @@
   "item.quartz_enhanced.blaze_quartz_axe":"Blaze Quartz Axe",
   "item.quartz_enhanced.blaze_quartz_pickaxe": "Blaze Quartz Pickaxe",
   "item.quartz_enhanced.roasted_seeds": "Roasted Seeds",
+  "item.quartz_enhanced.blaze_quartz_shovel": "Blaze Quartz Shovel",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -99,6 +100,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_normal": "Normal",
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "Charcoal",
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "Mode switch cooldown: %s s",
+  "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "Sneak + Right-Click: Burn nearby plants",
 
   "itemGroup.quartz_enhanced_tab": "Quartz enhanced Tab",
 
