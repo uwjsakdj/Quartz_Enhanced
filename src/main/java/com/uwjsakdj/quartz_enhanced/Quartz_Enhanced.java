@@ -8,6 +8,7 @@ import com.uwjsakdj.quartz_enhanced.item.ModCreativeModeTabs;
 import com.uwjsakdj.quartz_enhanced.item.ModItems;
 import com.uwjsakdj.quartz_enhanced.recipe.ModBrewingRecipes;
 import com.uwjsakdj.quartz_enhanced.recipe.ModRecipes;
+import com.uwjsakdj.quartz_enhanced.registry.ModLootModifiers;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraftforge.api.distmarker.Dist;
@@ -65,6 +66,7 @@ public class Quartz_Enhanced {
         ModRecipes.register(modEventBus);
         ModEffects.register(modEventBus);
         ModPotions.register(modEventBus);
+        ModLootModifiers.LOOT_MODIFIER_SERIALIZERS.register(modEventBus);
         modEventBus.addListener(ModBrewingRecipes::onCommonSetup);
         SOUNDS.register(modEventBus);
 

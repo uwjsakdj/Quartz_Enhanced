@@ -1,0 +1,13 @@
+{
+  "type": "quartz_enhanced:charcoal_axe",
+  "conditions": [
+    {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+        "items": [
+          "quartz_enhanced:blaze_quartz_axe"
+        ]
+      }
+    }
+  ]
+}
