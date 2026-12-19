@@ -88,9 +88,8 @@ dependencies {
     runtimeOnly fg.deobf("mezz.jei:jei-1.20.1-forge:15.20.0.106")
 
     compileOnly fg.deobf("curse.maven:jade-324717:5776962") // Jade
-
-    // 添加 JEED (Just Enough Effect Descriptions) 用于在 JEI 中显示 Buff 描述
-    runtimeOnly fg.deobf("curse.maven:jeed-532286:5186339")
+    compileOnly fg.deobf("curse.maven:farmers-delight-398521:8765179") // 农夫乐事 1.20.1-1.3.4
+    runtimeOnly fg.deobf("curse.maven:jeed-532286:5186339")// 添加 JEED (Just Enough Effect Descriptions) 用于在 JEI 中显示 Buff 描述
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
