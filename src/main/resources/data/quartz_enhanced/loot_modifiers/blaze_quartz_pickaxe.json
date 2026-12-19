@@ -1,0 +1,13 @@
+{
+  "type": "quartz_enhanced:blaze_quartz_pickaxe",
+  "conditions": [
+    {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+        "items": [
+          "quartz_enhanced:blaze_quartz_pickaxe"
+        ]
+      }
+    }
+  ]
+}
