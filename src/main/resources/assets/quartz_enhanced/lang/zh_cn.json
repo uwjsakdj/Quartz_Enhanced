@@ -62,6 +62,7 @@
   "item.quartz_enhanced.blaze_quartz_ingot": "烈焰石英锭",
   "item.quartz_enhanced.blaze_quartz_nugget": "烈焰石英粒",
   "item.quartz_enhanced.blaze_quartz_sword":"烈焰石英剑",
+  "item.quartz_enhanced.blaze_quartz_axe": "烈焰石英斧",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -92,6 +93,10 @@
   "tooltip.quartz_enhanced.moonlight_blade.line2": "一把吸收了月光的石英剑",
   "tooltip.quartz_enhanced.moonlight_blade.line3": "石英☆典藏",
   "tooltip.quartz_enhanced.moonlight_blade.cooldown": "技能冷却中: %s 秒",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode": "当前形态：%s",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode_normal": "普通",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "炭化",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "形态切换冷却中：%s 秒",
 
   "death.attack.resonance_workbench_explosion": "%1$s 因合成操作不当被炸死了",
   "death.attack.resonance_workbench_explosion.player": "%1$s 被 %2$s 的失败合成给炸死了",
@@ -102,6 +107,9 @@
   "message.quartz_enhanced.moonlight_blade.nether": "下界没有月光，无法使用此技能！",
   "message.quartz_enhanced.moonlight_blade.day": "白天的阳光过于刺眼，无法汇聚月光！",
   "message.quartz_enhanced.moonlight_blade.cooldown": "月光冷却中: %s 秒",
+  "message.quartz_enhanced.blaze_quartz_axe.mode_normal": "已切换至普通形态",
+  "message.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "已切换至炭化形态",
+  "message.quartz_enhanced.blaze_quartz_axe.cooldown": "形态切换冷却中：%s 秒",
 
   "itemGroup.quartz_enhanced_tab": "增强·石英",
 

@@ -62,6 +62,7 @@
   "item.quartz_enhanced.blaze_quartz_ingot": "Blaze Quartz Ingot",
   "item.quartz_enhanced.blaze_quartz_nugget": "Blaze Quartz Nugget",
   "item.quartz_enhanced.blaze_quartz_sword":"Blaze Quartz Sword",
+  "item.quartz_enhanced.blaze_quartz_axe":"Blaze Quartz Axe",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -92,6 +93,10 @@
   "tooltip.quartz_enhanced.moonlight_blade.line2": "A quartz sword that has absorbed the moonlight.",
   "tooltip.quartz_enhanced.moonlight_blade.line3": "Quartz ☆ Collection",
   "tooltip.quartz_enhanced.moonlight_blade.cooldown": "Skill cooldown: %s seconds",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode": "Current Mode: %s",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode_normal": "Normal",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "Charcoal",
+  "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "Mode switch cooldown: %s s",
 
   "itemGroup.quartz_enhanced_tab": "Quartz enhanced Tab",
 
@@ -108,6 +113,9 @@
   "message.quartz_enhanced.moonlight_blade.nether": "There is no moonlight in the Nether!",
   "message.quartz_enhanced.moonlight_blade.day": "The sunlight is too bright to gather moonlight!",
   "message.quartz_enhanced.moonlight_blade.cooldown": "Moonlight cooldown: %s seconds",
+  "message.quartz_enhanced.blaze_quartz_axe.mode_normal": "Switched to Normal Mode",
+  "message.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "Switched to Charcoal Mode",
+  "message.quartz_enhanced.blaze_quartz_axe.cooldown": "Mode switch cooldown: %s s",
 
   "death.attack.resonance_workbench_explosion": "%1$s died due to improper crafting operations",
   "death.attack.resonance_workbench_explosion.player": "%1$s was blown up by %2$s's failed crafting",
