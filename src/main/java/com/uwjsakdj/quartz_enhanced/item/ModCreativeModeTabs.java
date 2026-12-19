@@ -32,6 +32,7 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.QUARTZ_NETHER_FUNGUS_AROMATIC_STEW.get());
                         pOutput.accept(ModItems.QUARTZ_HONEY_PUDDING.get());
                         pOutput.accept(ModItems.QUARTZ_SPLINTER_BREAD.get());
+                        pOutput.accept(ModItems.ROASTED_SEEDS.get());
                         pOutput.accept(ModItems.REINFORCED_QUARTZ_SWORD.get());
                         pOutput.accept(ModItems.REINFORCED_QUARTZ_AXE.get());
                         pOutput.accept(ModItems.REINFORCED_QUARTZ_PICKAXE.get());
