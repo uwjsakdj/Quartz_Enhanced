@@ -11,6 +11,13 @@
     "quartz_enhanced:nature_quartz_axe",
     "quartz_enhanced:nature_quartz_pickaxe",
     "quartz_enhanced:nature_quartz_shovel",
-    "quartz_enhanced:nature_quartz_hoe"
+    "quartz_enhanced:nature_quartz_hoe",
+    "quartz_enhanced:chaos_blade",
+    "quartz_enhanced:moonlight_blade",
+    "quartz_enhanced:blaze_quartz_sword",
+    "quartz_enhanced:blaze_quartz_axe",
+    "quartz_enhanced:blaze_quartz_pickaxe",
+    "quartz_enhanced:blaze_quartz_shovel",
+    "quartz_enhanced:blaze_quartz_hoe"
   ]
 }

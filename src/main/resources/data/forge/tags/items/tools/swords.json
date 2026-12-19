@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "quartz_enhanced:reinforced_quartz_sword",
-    "quartz_enhanced:nature_quartz_sword"
+    "quartz_enhanced:nature_quartz_sword",
+    "quartz_enhanced:blaze_quartz_sword"
   ]
 }
