@@ -108,6 +108,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "形态切换冷却中：%s 秒",
   "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "潜行 + 右键：烧尽周围植物",
   "tooltip.quartz_enhanced.armor.blaze_quartz.desc": "烈焰庇护，燃烧一切",
+  "tooltip.quartz_enhanced.blaze_quartz_armor.protection": "穿上就能受到烈焰庇护",
 
   "death.attack.resonance_workbench_explosion": "%1$s 因合成操作不当被炸死了",
   "death.attack.resonance_workbench_explosion.player": "%1$s 被 %2$s 的失败合成给炸死了",

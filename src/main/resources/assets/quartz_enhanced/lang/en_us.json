@@ -108,6 +108,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "Mode switch cooldown: %s s",
   "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "Sneak + Right-Click: Burn nearby plants",
   "tooltip.quartz_enhanced.armor.blaze_quartz.desc": "Blaze protection that burns all",
+  "tooltip.quartz_enhanced.blaze_quartz_armor.protection": "Wearing this grants Blaze Protection",
 
   "itemGroup.quartz_enhanced_tab": "Quartz enhanced Tab",
 
