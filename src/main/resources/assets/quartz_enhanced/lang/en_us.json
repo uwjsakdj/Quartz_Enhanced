@@ -68,6 +68,10 @@
   "item.quartz_enhanced.blaze_quartz_shovel": "Blaze Quartz Shovel",
   "item.quartz_enhanced.blaze_quartz_hoe": "Blaze Quartz Hoe",
   "item.quartz_enhanced.blaze_quartz_knife": "Blaze Quartz Knife",
+  "item.quartz_enhanced.blaze_quartz_helmet": "Blaze Quartz Helmet",
+  "item.quartz_enhanced.blaze_quartz_chestplate": "Blaze Quartz Chestplate",
+  "item.quartz_enhanced.blaze_quartz_leggings": "Blaze Quartz Leggings",
+  "item.quartz_enhanced.blaze_quartz_boots": "Blaze Quartz Boots",
 
   "container.quartz_enhanced.resonance_workbench": "Resonance Workbench",
 
@@ -103,6 +107,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "Charcoal",
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "Mode switch cooldown: %s s",
   "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "Sneak + Right-Click: Burn nearby plants",
+  "tooltip.quartz_enhanced.armor.blaze_quartz.desc": "Blaze protection that burns all",
 
   "itemGroup.quartz_enhanced_tab": "Quartz enhanced Tab",
 
@@ -151,6 +156,8 @@
   "advancements.quartz_enhanced.chaos_blade.description": "Obtain the Chaos Blade",
   "advancements.quartz_enhanced.blaze_quartz_ingot.title": "Wildfire Cannot Burn It Out",
   "advancements.quartz_enhanced.blaze_quartz_ingot.description": "Obtain a Blaze Quartz Ingot",
+  "advancements.quartz_enhanced.blaze_quartz_armor.title": "Playing with Fire",
+  "advancements.quartz_enhanced.blaze_quartz_armor.description": "Obtain any piece of Blaze Quartz armor",
 
   "jei.quartz_enhanced.resonance": "Resonance",
   "jei.quartz_enhanced.safety": "Safety: %s%%",

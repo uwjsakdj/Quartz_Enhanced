@@ -68,6 +68,10 @@
   "item.quartz_enhanced.blaze_quartz_shovel": "烈焰石英锹",
   "item.quartz_enhanced.blaze_quartz_hoe": "烈焰石英锄",
   "item.quartz_enhanced.blaze_quartz_knife": "烈焰石英刀",
+  "item.quartz_enhanced.blaze_quartz_helmet": "烈焰石英头盔",
+  "item.quartz_enhanced.blaze_quartz_chestplate": "烈焰石英胸甲",
+  "item.quartz_enhanced.blaze_quartz_leggings": "烈焰石英护腿",
+  "item.quartz_enhanced.blaze_quartz_boots": "烈焰石英靴子",
 
   "container.quartz_enhanced.resonance_workbench": "共鸣工作台",
 
@@ -103,6 +107,7 @@
   "tooltip.quartz_enhanced.blaze_quartz_axe.mode_charcoal": "炭化",
   "tooltip.quartz_enhanced.blaze_quartz_axe.cooldown": "形态切换冷却中：%s 秒",
   "tooltip.quartz_enhanced.blaze_quartz_shovel.skill": "潜行 + 右键：烧尽周围植物",
+  "tooltip.quartz_enhanced.armor.blaze_quartz.desc": "烈焰庇护，燃烧一切",
 
   "death.attack.resonance_workbench_explosion": "%1$s 因合成操作不当被炸死了",
   "death.attack.resonance_workbench_explosion.player": "%1$s 被 %2$s 的失败合成给炸死了",
@@ -151,6 +156,8 @@
   "advancements.quartz_enhanced.chaos_blade.description": "获得混沌之刃",
   "advancements.quartz_enhanced.blaze_quartz_ingot.title": "野火烧不尽",
   "advancements.quartz_enhanced.blaze_quartz_ingot.description": "获得烈焰石英锭",
+  "advancements.quartz_enhanced.blaze_quartz_armor.title": "引火上身",
+  "advancements.quartz_enhanced.blaze_quartz_armor.description": "获得任意一件烈焰石英盔甲",
 
   "jei.quartz_enhanced.resonance": "共鸣",
   "jei.quartz_enhanced.safety": "安全性: %s%%",
