@@ -120,6 +120,14 @@ public class ModItems {
             ITEMS.register("blaze_quartz_hoe", BlazeQuartzHoe::new);
     public static final RegistryObject<Item> BLAZE_QUARTZ_KNIFE =
             ITEMS.register("blaze_quartz_knife", BlazeQuartzKnife::new);
+    public static final RegistryObject<Item> BLAZE_QUARTZ_HELMET =
+            ITEMS.register("blaze_quartz_helmet", () -> new BlazeQuartzArmorItem(ArmorItem.Type.HELMET));
+    public static final RegistryObject<Item> BLAZE_QUARTZ_CHESTPLATE =
+            ITEMS.register("blaze_quartz_chestplate", () -> new BlazeQuartzArmorItem(ArmorItem.Type.CHESTPLATE));
+    public static final RegistryObject<Item> BLAZE_QUARTZ_LEGGINGS =
+            ITEMS.register("blaze_quartz_leggings", () -> new BlazeQuartzArmorItem(ArmorItem.Type.LEGGINGS));
+    public static final RegistryObject<Item> BLAZE_QUARTZ_BOOTS =
+            ITEMS.register("blaze_quartz_boots", () -> new BlazeQuartzArmorItem(ArmorItem.Type.BOOTS));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

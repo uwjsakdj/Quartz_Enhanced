@@ -78,6 +78,10 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.BLAZE_QUARTZ_SHOVEL.get());
                         pOutput.accept(ModItems.BLAZE_QUARTZ_HOE.get());
                         pOutput.accept(ModItems.BLAZE_QUARTZ_KNIFE.get());
+                        pOutput.accept(ModItems.BLAZE_QUARTZ_HELMET.get());
+                        pOutput.accept(ModItems.BLAZE_QUARTZ_CHESTPLATE.get());
+                        pOutput.accept(ModItems.BLAZE_QUARTZ_LEGGINGS.get());
+                        pOutput.accept(ModItems.BLAZE_QUARTZ_BOOTS.get());
 
                         //药水
                         // --- 普通药水 ---

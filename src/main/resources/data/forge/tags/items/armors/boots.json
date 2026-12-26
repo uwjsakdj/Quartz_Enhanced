@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "quartz_enhanced:reinforced_quartz_boots",
-    "quartz_enhanced:nature_quartz_boots"
+    "quartz_enhanced:nature_quartz_boots",
+    "quartz_enhanced:blaze_quartz_boots"
   ]
 }

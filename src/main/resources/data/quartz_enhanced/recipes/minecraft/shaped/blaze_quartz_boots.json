@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": { "item": "quartz_enhanced:blaze_quartz_ingot" }
+  },
+  "result": {
+    "item": "quartz_enhanced:blaze_quartz_boots",
+    "count": 1
+  }
+}
